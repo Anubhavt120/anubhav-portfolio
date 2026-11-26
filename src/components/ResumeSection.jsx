@@ -13,7 +13,8 @@ import {
   IconGithub,
   IconLinkedin,
   IconCheckCircle2,
-  IconFileText
+  IconFileText,
+  IconArrowUpRight
 } from './Icons';
 
 export default function ResumeSection({ onOpenModal }) {
@@ -54,16 +55,22 @@ Tools: GitHub, VS Code, IntelliJ IDEA,
 CS Fundamentals: DSA, OOP, DBMS, Operating Systems
 
 EXPERIENCE
+Full Stack Web Development Intern (Sep – Nov 2026)
+Zidio Development
+• Engineered IntellMeet, an AI-powered enterprise meeting and collaboration platform with WebRTC video conferencing, automated transcription, and real-time collaboration.
+• Integrated Socket.io for low-latency messaging, Google Gemini AI for smart meeting summaries and action item extraction, and Kanban workflows.
+
 ASP.Net MVC Development Intern 2024 (July - August)
 Techpile Technology (P) Ltd., Lucknow
-• Developed a College Management System using ASP.NET MVC, C#, SQL Server, HTML, CSS, and Bootstrap, implementing modules for student, faculty, course, and attendance management.
+• Developed web application modules implementing student, faculty, course, and attendance management workflows.
 • Designed and integrated CRUD operations, user authentication, and database connectivity using Entity Framework, ensuring efficient data management and a user-friendly interface.
 
 PROJECTS
-College Management System (ASP.NET MVC Project) (2024)
-• Developed a web-based College Management System using ASP.NET MVC, C#, SQL Server, Entity Framework, HTML, CSS, Bootstrap, and JavaScript to manage students, faculty, courses, attendance, and academic records.
-• Implemented key features such as user authentication and role-based login (Admin, Faculty, Student), along with CRUD (Create, Read, Update, Delete) operations for student, faculty, course, and department management.
-• Designed a responsive and user-friendly interface with secure database integration, enabling efficient data management, faster record retrieval, and streamlined college administration.
+IntellMeet | AI-Powered Enterprise Meeting & Collaboration Platform (Sep – Nov 2026)
+Live: https://intellmeet-ochre-omega.vercel.app/
+• Developed an AI-powered enterprise meeting and collaboration platform during Full Stack Web Development Internship at Zidio Development.
+• Implemented low-latency WebRTC video conferencing with real-time video/audio streaming, live meeting chat, Q&A, and interactive polling using Socket.io.
+• Integrated AI Meeting Intelligence for automated real-time speech transcription, concise meeting summaries, and automatic extraction of key action items with Kanban task tracking.
 
 Carpet Management System: -Ongoing (2026)
 • Developed a Carpet Management System to manage carpet inventory, customer details, orders, and sales efficiently through a centralized system.
@@ -450,21 +457,40 @@ CERTIFICATIONS
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap' }}>
                   <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#f8fafc' }}>
-                    College Management System (ASP.NET MVC Project)
+                    IntellMeet | AI-Powered Enterprise Meeting & Collaboration Platform
                   </span>
                   <span style={{ fontSize: '0.85rem', color: '#38bdf8', fontFamily: 'var(--font-mono)' }}>
-                    (2024)
+                    (Sep – Nov 2026)
                   </span>
+                </div>
+                <div style={{ margin: '0.2rem 0 0.35rem 0' }}>
+                  <a
+                    href="https://intellmeet-ochre-omega.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontSize: '0.82rem',
+                      color: '#00f0ff',
+                      fontFamily: 'var(--font-mono)',
+                      textDecoration: 'none',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.3rem'
+                    }}
+                  >
+                    <span>Live Demo: intellmeet-ochre-omega.vercel.app</span>
+                    <IconArrowUpRight size={13} />
+                  </a>
                 </div>
                 <ul style={{ margin: '0.4rem 0 0 0', paddingLeft: '1.25rem', display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
                   <li style={{ fontSize: '0.9rem', color: '#cbd5e1', lineHeight: 1.6 }}>
-                    Developed a web-based College Management System using ASP.NET MVC, C#, SQL Server, Entity Framework, HTML, CSS, Bootstrap, and JavaScript to manage students, faculty, courses, attendance, and academic records.
+                    Architected and developed an AI-powered enterprise meeting platform during Full Stack Web Development Internship at Zidio Development.
                   </li>
                   <li style={{ fontSize: '0.9rem', color: '#cbd5e1', lineHeight: 1.6 }}>
-                    Implemented key features such as user authentication and role-based login (Admin, Faculty, Student), along with CRUD (Create, Read, Update, Delete) operations for student, faculty, course, and department management.
+                    Engineered low-latency WebRTC video conferencing with real-time video/audio streaming, live meeting chat, Q&A, and interactive polling using Socket.io.
                   </li>
                   <li style={{ fontSize: '0.9rem', color: '#cbd5e1', lineHeight: 1.6 }}>
-                    Designed a responsive and user-friendly interface with secure database integration, enabling efficient data management, faster record retrieval, and streamlined college administration.
+                    Integrated AI Meeting Intelligence for automated real-time speech transcription, concise meeting summaries, and automatic extraction of key action items with Kanban task tracking.
                   </li>
                 </ul>
               </div>

@@ -5,12 +5,15 @@
 /Parent 1 0 R
 /Resources 2 0 R
 /MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Annots [
+<</Type /Annot /Subtype /Link /Rect [45.354330708661422 450.6988188976376932 212.8743307086614891 441.4988188976377046] /Border [0 0 0] /A <</S /URI /URI (https://intellmeet-ochre-omega.vercel.app/) >> >>
+]
 /Contents 4 0 R
 >>
 endobj
 4 0 obj
 <<
-/Length 8636
+/Length 8576
 >>
 stream
 0.5670000000000001 w
@@ -203,21 +206,21 @@ BT
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
 39.6850393700787407 547.0868503937008427 Td
-(ASP.Net MVC Development Intern) Tj
+(Full Stack Web Development Intern) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
-475.5805511811024076 547.0868503937008427 Td
-(2024 \(July - August\)) Tj
+491.5105511811024144 547.0868503937008427 Td
+(Sep – Nov 2026) Tj
 ET
 BT
 /F3 8.5 Tf
 9.7749999999999986 TL
 0.275 0.314 0.373 rg
 39.6850393700787407 536.3151968503937042 Td
-(Techpile Technology \(P\) Ltd., Lucknow) Tj
+(Zidio Development) Tj
 ET
 BT
 /F1 8.2 Tf
@@ -231,8 +234,8 @@ BT
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
 56.6929133858267775 524.9766141732284268 Td
-(Developed a College Management System using ASP.NET MVC, C#, SQL Server, HTML, CSS, and Bootstrap, implementing modules) Tj
-T* (for student, faculty, course, and attendance management.) Tj
+(Engineered IntellMeet, an AI-powered enterprise meeting & collaboration platform featuring WebRTC video conferencing, automated) Tj
+T* (transcription, and real-time collaboration.) Tj
 ET
 BT
 /F1 8.2 Tf
@@ -246,8 +249,8 @@ BT
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
 56.6929133858267775 502.2994488188976447 Td
-(Designed and integrated CRUD operations, user authentication, and database connectivity using Entity Framework, ensuring efficient) Tj
-T* (data management and a user-friendly interface.) Tj
+(Integrated Socket.io for low-latency messaging, Google Gemini AI for smart meeting summaries and action item extraction, and Kanban) Tj
+T* (workflows.) Tj
 ET
 BT
 /F2 10.5 Tf
@@ -266,86 +269,93 @@ BT
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
 39.6850393700787407 454.110472440944875 Td
-(College Management System \(ASP.NET MVC Project\)) Tj
+(IntellMeet | AI-Powered Enterprise Meeting & Collaboration Platform) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
-529.8505511811024462 454.110472440944875 Td
-(\(2024\)) Tj
+485.5705511811023598 454.110472440944875 Td
+(\(Sep – Nov 2026\)) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0. 0.431 0.745 rg
+45.354330708661422 443.3388188976377364 Td
+(Live: https://intellmeet-ochre-omega.vercel.app/) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-45.354330708661422 442.7718897637795408 Td
+45.354330708661422 432.5671653543306547 Td
 (•) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-56.6929133858267775 442.7718897637795408 Td
-(Developed a web-based College Management System using ASP.NET MVC, C#, SQL Server, Entity Framework, HTML, CSS,) Tj
-T* (Bootstrap, and JavaScript to manage students, faculty, courses, attendance, and academic records.) Tj
+56.6929133858267775 432.5671653543306547 Td
+(Architected and developed an AI-powered enterprise meeting platform during Full Stack Web Development Internship at Zidio) Tj
+T* (Development.) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-45.354330708661422 420.0947244094488155 Td
+45.354330708661422 409.8899999999999295 Td
 (•) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-56.6929133858267775 420.0947244094488155 Td
-(Implemented key features such as user authentication and role-based login \(Admin, Faculty, Student\), along with CRUD \(Create, Read,) Tj
-T* (Update, Delete\) operations for student, faculty, course, and department management.) Tj
+56.6929133858267775 409.8899999999999295 Td
+(Implemented low-latency WebRTC video conferencing with real-time video/audio streaming, live meeting chat, Q&A, and interactive) Tj
+T* (polling using Socket.io.) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-45.354330708661422 397.4175590551180903 Td
+45.354330708661422 387.2128346456692043 Td
 (•) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-56.6929133858267775 397.4175590551180903 Td
-(Designed a responsive and user-friendly interface with secure database integration, enabling efficient data management, faster record) Tj
-T* (retrieval, and streamlined college administration.) Tj
+56.6929133858267775 387.2128346456692043 Td
+(Integrated AI Meeting Intelligence for automated real-time speech transcription, concise summaries, and action item extraction with) Tj
+T* (Kanban task tracking.) Tj
 ET
 BT
 /F2 9 Tf
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
-39.6850393700787407 371.9057480314960458 Td
+39.6850393700787407 361.7010236220471597 Td
 (Carpet Management System: -Ongoing) Tj
 ET
 BT
 /F1 9 Tf
 10.3499999999999996 TL
 0.118 0.161 0.231 rg
-529.8505511811024462 371.9057480314960458 Td
+529.8505511811024462 361.7010236220471597 Td
 (\(2026\)) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-45.354330708661422 360.5671653543307116 Td
+45.354330708661422 350.3624409448818255 Td
 (•) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-56.6929133858267775 360.5671653543307116 Td
+56.6929133858267775 350.3624409448818255 Td
 (Developed a Carpet Management System to manage carpet inventory, customer details, orders, and sales efficiently through a) Tj
 T* (centralized system.) Tj
 ET
@@ -353,14 +363,14 @@ BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-45.354330708661422 337.8899999999999864 Td
+45.354330708661422 327.6852755905511003 Td
 (•) Tj
 ET
 BT
 /F1 8.2 Tf
 9.4299999999999979 TL
 0.118 0.161 0.231 rg
-56.6929133858267775 337.8899999999999864 Td
+56.6929133858267775 327.6852755905511003 Td
 (Implemented features for carpet stock management, order tracking, customer management, and reporting, reducing manual) Tj
 T* (record-keeping and improving data accessibility.) Tj
 ET
@@ -368,26 +378,26 @@ BT
 /F2 10.5 Tf
 12.0749999999999993 TL
 0.059 0.118 0.275 rg
-39.6850393700787407 303.8742519685039269 Td
+39.6850393700787407 293.6695275590550409 Td
 (CERTIFICATIONS) Tj
 ET
 0.71 0.78 0.88 RG
 1.1338582677165356 w
-39.6850393700787407 299.6222834645669195 m
-555.5905511811024553 299.6222834645669195 l
+39.6850393700787407 289.4175590551180335 m
+555.5905511811024553 289.4175590551180335 l
 S
 BT
 /F1 8.5 Tf
 9.7749999999999986 TL
 0.118 0.161 0.231 rg
-45.354330708661422 289.7010236220472734 Td
+45.354330708661422 279.4962992125983874 Td
 (• Database Programming with SQL \(Oracle\)) Tj
 ET
 BT
 /F1 8.5 Tf
 9.7749999999999986 TL
 0.118 0.161 0.231 rg
-45.354330708661422 277.7955118110236299 Td
+45.354330708661422 267.5907874015747439 Td
 (• Intro to Cybersecurity \(Cisco\)) Tj
 ET
 endstream
@@ -562,7 +572,7 @@ endobj
 19 0 obj
 <<
 /Producer (jsPDF 4.2.1)
-/CreationDate (D:20260820221252+05'30')
+/CreationDate (D:20261127013338+05'30')
 >>
 endobj
 20 0 obj
@@ -576,33 +586,33 @@ endobj
 xref
 0 21
 0000000000 65535 f 
-0000008840 00000 n 
-0000010657 00000 n 
+0000008997 00000 n 
+0000010814 00000 n 
 0000000015 00000 n 
-0000000152 00000 n 
-0000008897 00000 n 
-0000009022 00000 n 
-0000009152 00000 n 
-0000009285 00000 n 
-0000009422 00000 n 
-0000009545 00000 n 
-0000009674 00000 n 
-0000009806 00000 n 
-0000009942 00000 n 
-0000010070 00000 n 
-0000010197 00000 n 
-0000010326 00000 n 
-0000010459 00000 n 
-0000010561 00000 n 
-0000010905 00000 n 
-0000010991 00000 n 
+0000000369 00000 n 
+0000009054 00000 n 
+0000009179 00000 n 
+0000009309 00000 n 
+0000009442 00000 n 
+0000009579 00000 n 
+0000009702 00000 n 
+0000009831 00000 n 
+0000009963 00000 n 
+0000010099 00000 n 
+0000010227 00000 n 
+0000010354 00000 n 
+0000010483 00000 n 
+0000010616 00000 n 
+0000010718 00000 n 
+0000011062 00000 n 
+0000011148 00000 n 
 trailer
 <<
 /Size 21
 /Root 20 0 R
 /Info 19 0 R
-/ID [ <AF1A75C4F81BA98CE1639D0AA38FDD40> <AF1A75C4F81BA98CE1639D0AA38FDD40> ]
+/ID [ <23A29462DA527F69A1AD0C22D4C476C7> <23A29462DA527F69A1AD0C22D4C476C7> ]
 >>
 startxref
-11095
+11252
 %%EOF

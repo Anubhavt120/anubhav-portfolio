@@ -122,20 +122,20 @@ export function buildResumePDF() {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(9);
   doc.setTextColor(...textColor);
-  doc.text('ASP.Net MVC Development Intern', margin, y);
+  doc.text('Full Stack Web Development Intern', margin, y);
   doc.setFont('helvetica', 'normal');
-  doc.text('2024 (July - August)', margin + contentWidth, y, { align: 'right' });
+  doc.text('Sep – Nov 2026', margin + contentWidth, y, { align: 'right' });
   y += 3.8;
 
   doc.setFont('helvetica', 'italic');
   doc.setFontSize(8.5);
   doc.setTextColor(70, 80, 95);
-  doc.text('Techpile Technology (P) Ltd., Lucknow', margin, y);
+  doc.text('Zidio Development', margin, y);
   y += 4;
 
   const expBullets = [
-    'Developed a College Management System using ASP.NET MVC, C#, SQL Server, HTML, CSS, and Bootstrap, implementing modules for student, faculty, course, and attendance management.',
-    'Designed and integrated CRUD operations, user authentication, and database connectivity using Entity Framework, ensuring efficient data management and a user-friendly interface.'
+    'Engineered IntellMeet, an AI-powered enterprise meeting & collaboration platform featuring WebRTC video conferencing, automated transcription, and real-time collaboration.',
+    'Integrated Socket.io for low-latency messaging, Google Gemini AI for smart meeting summaries and action item extraction, and Kanban workflows.'
   ];
 
   expBullets.forEach((bullet) => {
@@ -155,15 +155,21 @@ export function buildResumePDF() {
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(9);
   doc.setTextColor(...textColor);
-  doc.text('College Management System (ASP.NET MVC Project)', margin, y);
+  doc.text('IntellMeet | AI-Powered Enterprise Meeting & Collaboration Platform', margin, y);
   doc.setFont('helvetica', 'normal');
-  doc.text('(2024)', margin + contentWidth, y, { align: 'right' });
-  y += 4;
+  doc.text('(Sep – Nov 2026)', margin + contentWidth, y, { align: 'right' });
+  y += 3.8;
+
+  doc.setFont('helvetica', 'normal');
+  doc.setFontSize(8);
+  doc.setTextColor(0, 110, 190);
+  doc.textWithLink('Live: https://intellmeet-ochre-omega.vercel.app/', margin + 2, y, { url: 'https://intellmeet-ochre-omega.vercel.app/' });
+  y += 3.8;
 
   const proj1Bullets = [
-    'Developed a web-based College Management System using ASP.NET MVC, C#, SQL Server, Entity Framework, HTML, CSS, Bootstrap, and JavaScript to manage students, faculty, courses, attendance, and academic records.',
-    'Implemented key features such as user authentication and role-based login (Admin, Faculty, Student), along with CRUD (Create, Read, Update, Delete) operations for student, faculty, course, and department management.',
-    'Designed a responsive and user-friendly interface with secure database integration, enabling efficient data management, faster record retrieval, and streamlined college administration.'
+    'Architected and developed an AI-powered enterprise meeting platform during Full Stack Web Development Internship at Zidio Development.',
+    'Implemented low-latency WebRTC video conferencing with real-time video/audio streaming, live meeting chat, Q&A, and interactive polling using Socket.io.',
+    'Integrated AI Meeting Intelligence for automated real-time speech transcription, concise summaries, and action item extraction with Kanban task tracking.'
   ];
 
   proj1Bullets.forEach((bullet) => {

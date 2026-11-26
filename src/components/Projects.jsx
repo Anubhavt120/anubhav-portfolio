@@ -8,7 +8,8 @@ import {
   IconShield,
   IconServer,
   IconDatabase,
-  IconCode
+  IconCode,
+  IconArrowUpRight
 } from './Icons';
 
 export default function Projects() {
@@ -143,9 +144,34 @@ export default function Projects() {
                 <h3 style={{ fontSize: '1.8rem', fontWeight: 800, color: '#f8fafc' }}>
                   {selectedProject.title}
                 </h3>
-                <p style={{ fontSize: '1rem', color: themeColor, fontWeight: 600 }}>
+                <p style={{ fontSize: '1rem', color: themeColor, fontWeight: 600, marginBottom: selectedProject.liveUrl ? '1rem' : 0 }}>
                   {selectedProject.subtitle}
                 </p>
+
+                {selectedProject.liveUrl && (
+                  <div style={{ marginTop: '0.75rem', marginBottom: '0.5rem' }}>
+                    <a
+                      href={selectedProject.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-primary"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.5rem',
+                        padding: '0.65rem 1.4rem',
+                        fontSize: '0.9rem',
+                        textDecoration: 'none',
+                        borderRadius: '10px',
+                        boxShadow: `0 0 20px ${themeColor}40`
+                      }}
+                    >
+                      <IconSparkles size={16} />
+                      <span>Launch Live Platform</span>
+                      <IconArrowUpRight size={16} />
+                    </a>
+                  </div>
+                )}
               </div>
 
               {/* Project Tagline */}
@@ -210,6 +236,53 @@ export default function Projects() {
                   ))}
                 </div>
               </div>
+
+              {/* Bottom Action for Live Platform */}
+              {selectedProject.liveUrl && (
+                <div
+                  style={{
+                    marginTop: '2rem',
+                    paddingTop: '1.25rem',
+                    borderTop: '1px solid rgba(255, 255, 255, 0.08)',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    flexWrap: 'wrap',
+                    gap: '1rem'
+                  }}
+                >
+                  <div>
+                    <div style={{ fontSize: '0.75rem', color: '#94a3b8', fontFamily: 'var(--font-mono)', textTransform: 'uppercase' }}>
+                      Live Production URL
+                    </div>
+                    <a
+                      href={selectedProject.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ color: themeColor, fontWeight: 600, fontSize: '0.9rem', textDecoration: 'underline' }}
+                    >
+                      {selectedProject.liveUrl}
+                    </a>
+                  </div>
+                  <a
+                    href={selectedProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary"
+                    style={{
+                      padding: '0.6rem 1.25rem',
+                      fontSize: '0.85rem',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.4rem',
+                      textDecoration: 'none'
+                    }}
+                  >
+                    <span>Open Live Site</span>
+                    <IconArrowUpRight size={15} />
+                  </a>
+                </div>
+              )}
             </div>
           </div>
         )}

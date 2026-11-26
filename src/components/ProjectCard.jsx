@@ -131,7 +131,7 @@ export default function ProjectCard({ project, onSelect }) {
 
         {/* Visual Content inside 3D screen */}
         {isCyan ? (
-          /* College Management UI Visualizer */
+          /* IntellMeet AI Visualizer */
           <div style={{ zIndex: 2, display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
             <div style={{ display: 'flex', gap: '0.5rem' }}>
               <div
@@ -143,8 +143,8 @@ export default function ProjectCard({ project, onSelect }) {
                   padding: '0.6rem 0.8rem'
                 }}
               >
-                <div style={{ fontSize: '0.65rem', color: '#64748b', fontFamily: 'var(--font-mono)' }}>MODULES</div>
-                <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#00f0ff' }}>Student • Faculty • Attendance</div>
+                <div style={{ fontSize: '0.65rem', color: '#64748b', fontFamily: 'var(--font-mono)' }}>ENTERPRISE COLLAB</div>
+                <div style={{ fontSize: '0.85rem', fontWeight: 700, color: '#00f0ff' }}>WebRTC Video • AI Summaries • Kanban</div>
               </div>
               <div
                 style={{
@@ -157,8 +157,8 @@ export default function ProjectCard({ project, onSelect }) {
                   gap: '0.4rem'
                 }}
               >
-                <IconShield size={16} className="text-cyan-400" />
-                <span style={{ fontSize: '0.75rem', fontWeight: 600, color: '#cbd5e1' }}>RBAC Auth</span>
+                <IconSparkles size={16} className="text-cyan-400" />
+                <span style={{ fontSize: '0.75rem', fontWeight: 600, color: '#cbd5e1' }}>AI Live Sync</span>
               </div>
             </div>
 
@@ -174,7 +174,7 @@ export default function ProjectCard({ project, onSelect }) {
               }}
             >
               <span style={{ fontSize: '0.7rem', color: '#94a3b8', fontFamily: 'var(--font-mono)' }}>
-                [SQL Server] ↔ [Entity Framework] ↔ [MVC Controller]
+                [WebRTC / Socket.io] ↔ [Express & Node API] ↔ [Gemini AI Engine]
               </span>
               <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#00f0ff', boxShadow: '0 0 6px #00f0ff' }} />
             </div>
@@ -233,33 +233,113 @@ export default function ProjectCard({ project, onSelect }) {
 
       {/* Project Heading & Details */}
       <div>
-        <h3
-          style={{
-            fontSize: '1.5rem',
-            fontWeight: 800,
-            color: '#f8fafc',
-            marginBottom: '0.4rem',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between'
-          }}
-        >
-          <span>{project.title}</span>
-          <IconArrowUpRight
-            size={20}
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '0.4rem' }}>
+          <h3
             style={{
-              color: isHovered ? themeColor : '#64748b',
-              transform: isHovered ? 'translate(2px, -2px)' : 'none',
-              transition: 'all 0.2s ease'
+              fontSize: '1.5rem',
+              fontWeight: 800,
+              color: '#f8fafc',
+              margin: 0
             }}
-          />
-        </h3>
+          >
+            {project.title}
+          </h3>
+
+          {project.liveUrl ? (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              title="Open Live Platform"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.35rem',
+                padding: '0.35rem 0.7rem',
+                borderRadius: '8px',
+                background: `${themeColor}18`,
+                border: `1px solid ${themeColor}60`,
+                color: themeColor,
+                textDecoration: 'none',
+                fontSize: '0.8rem',
+                fontWeight: 700,
+                transition: 'all 0.2s ease',
+                zIndex: 3
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.background = `${themeColor}35`;
+                e.currentTarget.style.transform = 'translateY(-1px)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.background = `${themeColor}18`;
+                e.currentTarget.style.transform = 'translateY(0)';
+              }}
+            >
+              <span>Live App</span>
+              <IconArrowUpRight size={15} />
+            </a>
+          ) : (
+            <IconArrowUpRight
+              size={20}
+              style={{
+                color: isHovered ? themeColor : '#64748b',
+                transform: isHovered ? 'translate(2px, -2px)' : 'none',
+                transition: 'all 0.2s ease'
+              }}
+            />
+          )}
+        </div>
+
         <div style={{ fontSize: '0.9rem', color: themeColor, fontWeight: 600, marginBottom: '0.75rem' }}>
           {project.subtitle}
         </div>
-        <p style={{ fontSize: '0.95rem', color: '#94a3b8', lineHeight: 1.65 }}>
+        <p style={{ fontSize: '0.95rem', color: '#94a3b8', lineHeight: 1.65, marginBottom: project.liveUrl ? '1rem' : 0 }}>
           {project.tagline}
         </p>
+
+        {project.liveUrl && (
+          <div style={{ marginBottom: '1rem' }}>
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: '0.5rem',
+                width: '100%',
+                padding: '0.7rem 1rem',
+                borderRadius: '10px',
+                background: `linear-gradient(135deg, ${themeColor}25 0%, ${themeColor}10 100%)`,
+                border: `1.5px solid ${themeColor}`,
+                color: '#ffffff',
+                fontWeight: 700,
+                fontSize: '0.88rem',
+                textDecoration: 'none',
+                boxShadow: `0 4px 15px ${themeColor}25`,
+                transition: 'all 0.25s ease',
+                cursor: 'pointer',
+                zIndex: 3
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.background = `linear-gradient(135deg, ${themeColor}45 0%, ${themeColor}25 100%)`;
+                e.currentTarget.style.boxShadow = `0 6px 20px ${themeColor}50`;
+                e.currentTarget.style.transform = 'translateY(-2px)';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.background = `linear-gradient(135deg, ${themeColor}25 0%, ${themeColor}10 100%)`;
+                e.currentTarget.style.boxShadow = `0 4px 15px ${themeColor}25`;
+                e.currentTarget.style.transform = 'translateY(0)';
+              }}
+            >
+              <IconSparkles size={16} style={{ color: themeColor }} />
+              <span>Visit Live Platform ↗</span>
+            </a>
+          </div>
+        )}
       </div>
 
       {/* Core Features List */}

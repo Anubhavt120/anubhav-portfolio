@@ -79,15 +79,29 @@ export const skillCategories = [
 
 export const experienceData = [
   {
+    id: "zidio-internship",
+    role: "Full Stack Web Development Intern",
+    company: "Zidio Development",
+    location: "Remote, India",
+    period: "2026 (Sep – Nov)",
+    badge: "Internship",
+    summary: "Engineered IntellMeet, an AI-powered enterprise meeting and collaboration platform featuring WebRTC video conferencing, automated transcription, and real-time collaboration.",
+    responsibilities: [
+      "Architected and deployed low-latency WebRTC video conferencing and real-time messaging systems using Socket.io and React.",
+      "Integrated AI Meeting Intelligence for automated transcription, smart meeting summaries, and action item extraction with task management."
+    ],
+    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "WebRTC", "Socket.io", "Gemini AI", "Tailwind CSS"]
+  },
+  {
     id: "techpile-internship",
     role: "Full Stack / Web Development Intern",
     company: "Techpile Technology (P) Ltd., Lucknow",
     location: "Lucknow, India",
     period: "2024 (July - August)",
     badge: "Internship",
-    summary: "Engineered core modules and relational database connectivity for an enterprise College Management System.",
+    summary: "Engineered core modules and relational database connectivity for web systems.",
     responsibilities: [
-      "Developed a College Management System implementing modules for student, faculty, course, and attendance management.",
+      "Developed web application modules implementing student, faculty, course, and attendance management workflows.",
       "Designed and integrated CRUD operations, user authentication, and database connectivity, ensuring efficient data management and a user-friendly interface."
     ],
     technologies: ["JavaScript", "HTML5", "CSS3", "Bootstrap", "SQL Server", "ASP.NET MVC", "C#"]
@@ -96,12 +110,47 @@ export const experienceData = [
 
 export const projectsData = [
   {
+    id: "intellmeet",
+    title: "IntellMeet",
+    subtitle: "AI-Powered Enterprise Meeting & Collaboration Platform",
+    period: "Sep – Nov 2026",
+    status: "Completed",
+    statusColor: "#00f0ff",
+    tagline: "AI-powered enterprise meeting and collaboration platform featuring WebRTC video conferencing, automated AI transcription, smart meeting summaries, and integrated Kanban task management.",
+    liveUrl: "https://intellmeet-ochre-omega.vercel.app/",
+    technologies: [
+      "WebRTC",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Socket.io",
+      "Gemini AI",
+      "Tailwind CSS"
+    ],
+    features: [
+      "Engineered an AI-powered enterprise meeting and collaboration platform during Full Stack Web Development Internship at Zidio Development (Sep–Nov 2026).",
+      "Implemented low-latency WebRTC video conferencing with real-time audio/video streaming, live meeting chat, Q&A, and interactive polling.",
+      "Integrated AI Meeting Intelligence for automated real-time speech transcription, concise summaries, and action item extraction.",
+      "Built integrated Kanban task boards and workspace dashboards to track post-meeting action deliverables and team workflows."
+    ],
+    architecture: {
+      conferencing: "WebRTC Video/Audio Streaming",
+      realtime: "Socket.io Bi-directional Messaging",
+      aiIntelligence: "Google Gemini / LLM Transcription & Summaries",
+      database: "MongoDB Document Storage",
+      backend: "Node.js / Express.js REST API",
+      frontend: "React.js Dynamic UI"
+    },
+    visualTheme: "cyan"
+  },
+  {
     id: "carpet-management-system",
     title: "Carpet Management System",
     subtitle: "MERN Full-Stack Centralized Management System",
     period: "Ongoing (2026)",
     status: "Ongoing",
-    statusColor: "#00f0ff",
+    statusColor: "#a855f7",
     tagline: "Centralized MERN stack solution to manage carpet inventory, customer details, orders, and sales efficiently.",
     technologies: [
       "MERN Stack",
@@ -123,36 +172,6 @@ export const projectsData = [
       frontend: "React.js Dynamic UI"
     },
     visualTheme: "violet"
-  },
-  {
-    id: "college-management-system",
-    title: "College Management System",
-    subtitle: "Web Application Project",
-    period: "2024",
-    status: "Completed",
-    statusColor: "#10b981",
-    tagline: "Web-based College Management System to manage students, faculty, courses, attendance, and academic records.",
-    technologies: [
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "SQL Server",
-      "C#",
-      "Entity Framework"
-    ],
-    features: [
-      "Developed a web-based College Management System to manage students, faculty, courses, attendance, and academic records.",
-      "Implemented key features such as user authentication and role-based login (Admin, Faculty, Student), along with CRUD operations for student, faculty, course, and department management.",
-      "Designed a responsive and user-friendly interface with secure database integration, enabling efficient data management and faster record retrieval."
-    ],
-    architecture: {
-      framework: "MVC Web Architecture",
-      database: "Microsoft SQL Server",
-      orm: "Entity Framework",
-      security: "Role-Based Authentication (Admin, Faculty, Student)"
-    },
-    visualTheme: "cyan"
   }
 ];
 
